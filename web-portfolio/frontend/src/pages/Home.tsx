@@ -6,6 +6,7 @@ import DropdownMenu from "../components/DropdownMenu.tsx";
 import { Header } from "../components/Header.tsx";
 import { Footer } from "../components/Footer.tsx";
 import { ENV } from "../config/env";
+import { GITHUB_URL } from "../constants/url";
 import "../styles/pages/home.css";
 
 import level5Img from "../assets/levels/star05.svg";
@@ -907,10 +908,18 @@ function HomeContent() {
                       <div>
                         <h3 className="font-bold-setting">●ソースURL</h3>
                         <a
-                          href="http://localhost:5173/"
+                          href={GITHUB_URL.WEB_PORTFOLIO}
+                          target="_blank"
                           className="home-works-text-space-x link-text-setting"
                         >
-                          Git Hub
+                          Web App
+                        </a>
+                        <a
+                          href={GITHUB_URL.PORTFOLIO_MANAGER}
+                          target="_blank"
+                          className="home-works-text-space-x link-text-setting"
+                        >
+                          Desktop App
                         </a>
                       </div>
                     </div>
