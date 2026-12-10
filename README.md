@@ -115,8 +115,8 @@ URLへアクセスする前に以下の **DB(MySQL) テーブル作成** と **�
 
 2. PHPMyAdminのログイン画面から以下でログイン
 
-   サーバ：db
-   ユーザ名:your_user
+   サーバ：db<br>
+   ユーザ名:your_user<br>
    パスワード:your_password
 
 3. データベース dev_portfolio_db を選択して SQL タブを開く
@@ -131,8 +131,10 @@ URLへアクセスする前に以下の **DB(MySQL) テーブル作成** と **�
 1. **Visual Studio 2026** で ./管理ツール/PortfolioManager/PortfolioManager.slnx を開く
    (ワークロード：「.NET デスクトップ開発」が必要なため、ない場合は Visual Studio のインストーラーからインストールをお願いします。)
 
-2. デバッグ 状態で ▶PortfolioManager のボタンを押下して起動
+2. ./PortfolioManager/appsettings.Development.json.example のファイル名を appsettings.Development.json に変更
 
-3. 任意の名前・アカウントID・パスワードを入力して登録
+3. デバッグ 状態で ▶PortfolioManager のボタンを押下して起動
+
+4. 任意の名前・アカウントID・パスワードを入力して登録
 
 **ここまで実施完了後、<http://localhost:5173> にアクセスするとログイン画面から登録したアカウントID・パスワードでログインが可能です。**
