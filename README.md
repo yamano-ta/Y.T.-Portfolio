@@ -126,6 +126,7 @@ URLへアクセスする前に以下の **DB(MySQL) テーブル作成** と **�
    - 02_AlterTable.txt
 
 ## デスクトップアプリ側開発環境構築とアカウント作成
+※デスクトップアプリは**PortfolioManager**で管理しています。ポートフォリオサイトからアクセスしてプロジェクトのクローンをお願いします。
 
 1. **Visual Studio 2026** で ./管理ツール/PortfolioManager/PortfolioManager.slnx を開く
    (ワークロード：「.NET デスクトップ開発」が必要なため、ない場合は Visual Studio のインストーラーからインストールをお願いします。)
