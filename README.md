@@ -128,7 +128,7 @@ URLへアクセスする前に以下の **DB(MySQL) テーブル作成** と **�
 ## デスクトップアプリ側開発環境構築とアカウント作成
 ※デスクトップアプリは**PortfolioManager**リポジトリで管理しています。ポートフォリオサイトからアクセスしてプロジェクトのクローンをお願いします。
 
-1. **Visual Studio 2026** で ./管理ツール/PortfolioManager/PortfolioManager.slnx を開く
+1. **Visual Studio 2026** で ./PortfolioManager/PortfolioManager.slnx を開く
    (ワークロード：「.NET デスクトップ開発」が必要なため、ない場合は Visual Studio のインストーラーからインストールをお願いします。)
 
 2. ./PortfolioManager/appsettings.Development.json.example のファイル名を appsettings.Development.json に変更
