@@ -1,0 +1,21 @@
+@reference "tailwindcss";
+
+.errorpage-view-setting {
+  @apply p-2 text-left;
+}
+
+.errorpage-view-setting h1 {
+  @apply text-4xl font-black;
+}
+
+.errorpage-view-setting h2 {
+  @apply text-2xl font-bold;
+}
+
+.errorpage-button-setting {
+  @apply px-5 py-1;
+}
+
+.errorpage-background {
+  @apply mx-5 mt-5 w-auto h-auto bg-gray-50;
+}

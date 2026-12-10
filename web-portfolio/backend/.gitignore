@@ -1,0 +1,36 @@
+# 仮想環境フォルダ
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# 自動生成キャッシュフォルダ
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# SQLiteのデータベースファイル
+*.db
+*.sqlite3
+
+# ログファイル
+logs/
+*.log
+
+# テスト・リンター・フォーマッターのキャッシュ
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ビルド・パッケージ配布物
+build/
+dist/
+*.egg-info/
+
+# AIツール
+.cursor/
+.claude/

@@ -1,0 +1,16 @@
+# エディタ設定（VS Code）
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# 環境変数・秘密鍵等ファイル
+.env
+.env.*
+!.env.example

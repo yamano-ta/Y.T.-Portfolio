@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+.header-block-setting {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  @apply bg-zinc-950;
+}
+
+.header-setting {
+  @apply pl-5 py-1 flex justify-between items-center;
+  @media (max-width: 768px) {
+    @apply py-0.5;
+  }
+  @media (max-width: 512px) {
+    @apply pl-1.5 pt-0.5 pb-0;
+  }
+}
+
+.header-padding-right-setting {
+  @apply pr-8;
+  @media (max-width: 512px) {
+    @apply pr-2.5;
+  }
+}
+
+.header-text-setting {
+  color: #f3f1ed;
+}
+
+.header-bottom-content {
+  @apply mt-15;
+}
+
+.header-log-size {
+  @apply h-12 w-auto;
+}
+
+.header-userid-setting {
+  @apply text-sm;
+}

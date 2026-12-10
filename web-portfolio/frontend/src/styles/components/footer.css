@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.footer-size {
+  @apply pb-6 pt-6;
+  width: auto;
+}
+
+.footer-setting {
+  @apply bg-zinc-950 mt-8;
+}
+
+.footer-font-setting {
+  @apply text-xs;
+  color: #f3f1ed;
+}

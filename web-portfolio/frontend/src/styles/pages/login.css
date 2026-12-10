@@ -1,0 +1,65 @@
+@import "tailwindcss";
+.login-page-size {
+  @apply mx-auto flex justify-center items-center h-screen;
+}
+
+.login-block-setting {
+  max-width: 380px;
+  max-height: 475px;
+  @apply mx-4 my-6 w-full h-full bg-gray-50;
+  @media (max-width: 1024px) {
+    max-width: 340px;
+    max-height: 415px;
+  }
+}
+
+.login-logoandtitle-position {
+  @apply flex justify-center;
+}
+
+.login-title-font-setting {
+  font-size: 40px;
+  @media (max-width: 1024px) {
+    font-size: 32px;
+  }
+}
+
+.login-textbox-size {
+  max-width: 280px;
+  @media (max-width: 1024px) {
+    max-width: 250px;
+  }
+}
+
+.login-textbox-setting {
+  border: 2px solid rgb(88, 102, 102);
+  @apply focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.login-loginid-textbox-setting {
+  @apply w-full py-1 px-2;
+}
+
+.login-password-textbox-setting {
+  @apply w-full py-1 pl-2 pr-9;
+}
+
+.login-password-block-setting {
+  @apply relative flex items-center;
+}
+
+.login-eyeimg-size {
+  @apply w-5 h-5 object-contain;
+}
+
+.login-eyebutton-setting {
+  @apply absolute right-2.5 bg-transparent border-none cursor-pointer flex items-center justify-center;
+}
+
+.login-button-setting {
+  @apply px-10 py-1;
+}
+
+.login-error-message {
+  @apply text-red-500 text-xs text-left font-semibold;
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.button-setting {
+  @apply border-2 focus-visible:border-blue-500 focus:outline-none cursor-pointer hover:scale-105 active:scale-95 duration-200 ease-out rounded-md text-[#f3f1ed] bg-slate-950;
+}

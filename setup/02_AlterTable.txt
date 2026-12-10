@@ -1,0 +1,19 @@
+ALTER TABLE t_account_lock
+ADD CONSTRAINT fk_account_lock_account
+FOREIGN KEY (account_id)
+REFERENCES m_account (id)
+ON DELETE RESTRICT;
+
+ALTER TABLE t_account_lock
+ADD INDEX idx_locked_until (locked_until);
+
+ALTER TABLE t_login_log
+ADD CONSTRAINT fk_login_log_account
+FOREIGN KEY (account_id)
+REFERENCES m_account(id)
+ON DELETE RESTRICT;
+
+ALTER TABLE t_login_log
+ADD INDEX idx_account_id (account_id),
+ADD INDEX idx_input_login_id (input_login_id),
+ADD INDEX idx_logged_at (logged_at);

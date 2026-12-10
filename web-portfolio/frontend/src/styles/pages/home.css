@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+/*各表示内容共有設定*/
+.home-text-setting {
+  @media (max-width: 560px) {
+    @apply mx-6;
+  }
+  @media (max-width: 480px) {
+    @apply mx-3.5;
+  }
+  @media (max-width: 420px) {
+    @apply mx-1;
+  }
+}
+
+/*ロゴ・タイトルの背景設定*/
+@keyframes title-block-shadow-anim {
+  from {
+    background-position: 50% 100%;
+  }
+  to {
+    background-position: 50% 0%;
+  }
+}
+
+.home-title-block-background-shadow {
+  background-size: 100% 200%;
+  animation: title-block-shadow-anim 0.8s ease forwards;
+  @apply bg-linear-to-b from-zinc-950 from-35% via-transparent via-47% to-transparent;
+}
+
+.home-title-block-setting {
+  @apply w-full md:h-127  max-md:h-112;
+}
+
+/*ロゴ・タイトル表示設定*/
+@keyframes titleandlogo-fade-up-anim {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home-titleandlogo-fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+
+  animation: titleandlogo-fade-up-anim 0.8s 0.8s forwards;
+}
+
+.home-titleandlogo-fade-up h2 {
+  font-size: 42px;
+  @media (max-width: 1024px) {
+    font-size: 34px;
+  }
+  @media (max-width: 768px) {
+    font-size: 30px;
+  }
+}
+/*要素フェードアップ設定*/
+.home-components-fade-up {
+  opacity: 1;
+  transform: translateY(0);
+  animation: titleandlogo-fade-up-anim 0.8s forwards;
+}
+
+/*タイトル等のフォントカラー設定*/
+.home-title-setting {
+  color: #f3f1ed;
+  @apply mt-0;
+}
+
+.home-greeting-setting {
+  color: #f3f1ed;
+}
+
+/*プロファイル関連設定*/
+.home-profile-setting h3 {
+  font-size: 32px;
+  @media (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+
+/*スキル関連設定*/
+.home-skills-desktopapp-left-comp-width {
+  @apply w-55 sm:w-60;
+  @media (max-width: 550px) {
+    @apply w-50;
+  }
+  @media (max-width: 450px) {
+    @apply w-43;
+  }
+  @media (max-width: 380px) {
+    @apply w-36;
+  }
+}
+
+.home-skills-left-comp-width {
+  @apply w-44;
+  @media (max-width: 1280px) {
+    @apply w-55 sm:w-60;
+  }
+  @media (max-width: 550px) {
+    @apply w-50;
+  }
+  @media (max-width: 450px) {
+    @apply w-43;
+  }
+  @media (max-width: 380px) {
+    @apply w-36;
+  }
+}
+
+.home-skills-frontend-width {
+  @apply w-44;
+  @media (max-width: 1280px) {
+    @apply w-60;
+  }
+}
+
+.home-skills-star-setting {
+  @apply object-contain h-9 block mx-auto;
+}
+
+.home-skills-table-setting {
+  @apply py-1 sm:py-1.5;
+}
+
+.home-skills-subtext-size {
+  @media (max-width: 640px) {
+    font-size: 14px;
+    @apply leading-none;
+  }
+}
+
+.home-skills-row-height {
+  @apply min-h-12 flex items-center justify-center;
+}
+
+.home-skills-flex-setting {
+  @apply flex gap-19;
+  @media (max-width: 1280px) {
+    @apply block;
+  }
+}
+
+.home-skills-desc-setting {
+  @media (max-width: 560px) {
+    @apply text-left;
+  }
+}
+
+.home-skills-br-setting {
+  @media (max-width: 560px) {
+    @apply hidden;
+  }
+}
+
+/*ワーク関連設定*/
+.home-works-flex-setting {
+  @apply flex gap-6;
+  @media (max-width: 1024px) {
+    @apply flex-col;
+  }
+}
+
+.home-works-flex-order-setting {
+  @media (max-width: 1024px) {
+    @apply order-first;
+  }
+}
+
+.home-works-img-setting {
+  @apply object-contain max-w-110;
+  @media (max-width: 1024px) {
+    @apply mx-auto;
+  }
+  @media (max-width: 768px) {
+    @apply mx-auto max-w-95;
+  }
+  @media (max-width: 512px) {
+    @apply mx-auto max-w-75 w-full;
+  }
+}
+
+.home-works-img-block-setting {
+  @apply my-auto;
+  @media (max-width: 1024px) {
+    @apply my-0;
+  }
+}
+
+.home-works-text-setting {
+  @media (min-width: 560px) and (max-width: 1024px) {
+    @apply mx-10;
+  }
+}
+
+.home-works-text-setting h3 {
+  font-size: 24px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+.home-works-text-space-x {
+  @apply pl-5.5;
+}
+
+.home-works-text-space-x-l {
+  @apply pl-9.5;
+}
+
+.home-works-text-space-y {
+  @apply mb-2.5;
+}
+
+.home-works-comp-setting {
+  @apply mx-5;
+  @media (max-width: 1024px) {
+    @apply mx-0;
+  }
+}
+
+.home-works-br-setting {
+  @media (min-width: 831px) {
+    @apply hidden;
+  }
+}
+
+.home-works-seizo-br-setting {
+  @media (min-width: 434px) {
+    @apply hidden;
+  }
+}
+
+/*問い合わせ先関連設定*/
+.home-contact-img-setting {
+  @apply object-contain max-w-17;
+}
