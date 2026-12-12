@@ -34,3 +34,6 @@ dist/
 # AIツール
 .cursor/
 .claude/
+
+# AWS Lambdaデプロイ用フォルダ
+package/
