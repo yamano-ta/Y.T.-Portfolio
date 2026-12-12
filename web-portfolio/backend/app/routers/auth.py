@@ -114,7 +114,7 @@ def record_login_log(
     # AWSのロードバランサーやNginx等を経由している場合、元クライアントIP取得
     forwarded_for = request.headers.get("X-Forwarded-For")
     if forwarded_for:
-        ip_address = forwarded_for.split(",").strip()
+        ip_address = [item.strip() for item in forwarded_for.split(",")]
     else:
         ip_address = request.client.host if request.client else "0.0.0.0"
 
