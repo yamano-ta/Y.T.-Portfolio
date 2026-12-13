@@ -16,7 +16,6 @@
   background-size: 300% 300%;
   animation: background-anim 10s ease infinite;
   width: 100vw;
-  height: 100vh;
   overflow: hidden;
-  @apply bg-linear-to-br from-slate-50 via-gray-600 to-zinc-950;
+  @apply bg-linear-to-br from-slate-50 via-gray-600 to-zinc-950 h-lvh;
 }

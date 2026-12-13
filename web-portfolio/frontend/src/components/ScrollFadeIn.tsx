@@ -4,7 +4,7 @@ import { useInView } from "react-intersection-observer";
 export function ScrollFadeInUp({ children }: { children: React.ReactNode }) {
   const { ref, inView } = useInView({
     triggerOnce: true,
-    threshold: 0.6,
+    threshold: 0.3,
   });
 
   return (

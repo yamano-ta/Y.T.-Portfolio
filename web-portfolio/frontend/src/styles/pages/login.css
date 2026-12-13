@@ -1,12 +1,13 @@
 @import "tailwindcss";
 .login-page-size {
-  @apply mx-auto flex justify-center items-center h-screen;
+  @apply mx-auto flex justify-center items-center h-dvh;
 }
 
 .login-block-setting {
   max-width: 380px;
   max-height: 475px;
-  @apply mx-4 my-6 w-full h-full bg-gray-50;
+  background-color: #f3f1ed;
+  @apply mx-4 my-6 w-full h-full;
   @media (max-width: 1024px) {
     max-width: 340px;
     max-height: 415px;

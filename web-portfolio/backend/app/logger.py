@@ -22,7 +22,7 @@ def setup_logger() -> logging.Logger:
     アプリケーション共通のロガーを初期化して返す関数
     """
     logger = logging.getLogger(constants.APP_TITLE)
-    logger.setLevel(logging.DEBUG)
+    logger.setLevel(logging.INFO)
 
     # すでにハンドラが設定されている場合は重複出力を防ぐためそのまま返す
     if logger.handlers:

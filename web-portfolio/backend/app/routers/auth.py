@@ -225,7 +225,7 @@ def login(
 
     # アカウントが存在しない場合
     if not account:
-        logger.warning(f"ログイン失敗(アカウントが存在しない): login_id = '{account.login_id}'")
+        logger.warning(f"ログイン失敗(アカウントが存在しない): login_id = '{input_id}'")
         record_login_log(
             db,
             account_id=None,
