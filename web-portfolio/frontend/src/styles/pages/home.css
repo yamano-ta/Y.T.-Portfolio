@@ -26,11 +26,11 @@
 .home-title-block-background-shadow {
   background-size: 100% 200%;
   animation: title-block-shadow-anim 0.8s ease forwards;
-  @apply bg-linear-to-b from-zinc-950 from-35% via-transparent via-47% to-transparent;
+  @apply bg-linear-to-b from-zinc-950 from-39% via-transparent via-49% to-transparent;
 }
 
 .home-title-block-setting {
-  @apply w-full md:h-127  max-md:h-112;
+  @apply w-full md:h-145  max-md:h-130;
 }
 
 /*ロゴ・タイトル表示設定*/

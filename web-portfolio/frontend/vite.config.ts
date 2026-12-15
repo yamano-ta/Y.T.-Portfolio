@@ -13,5 +13,16 @@ export default defineConfig({
   },
   build: {
     sourcemap: true,
+    rollupOptions: {
+      onwarn(warning, warn) {
+        if (
+          warning.code === "SOURCEMAP_BROKEN" &&
+          warning.plugin === "@tailwindcss/vite:generate:build"
+        ) {
+          return;
+        }
+        warn(warning);
+      },
+    },
   },
 });

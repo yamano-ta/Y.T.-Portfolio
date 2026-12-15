@@ -36,7 +36,7 @@ function HomeContent() {
           <div className="pt-6 px-3 text-left">{errorMessage}</div>
         ) : (
           <div>
-            <div className="home-title-block-setting home-title-block-background-shadow">
+            <div className="home-title-block-setting home-title-block-background-shadow header-bottom-content">
               <div className="home-titleandlogo-fade-up">
                 <img
                   src={logoLightImg}

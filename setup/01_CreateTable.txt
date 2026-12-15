@@ -7,7 +7,7 @@ login_id VARCHAR(50) NOT NULL UNIQUE,
 
 password_hash CHAR(84) NOT NULL,
 
-delete_flag TINYINT(1) DEFAULT 0 NOT NULL,
+delete_flag BOOLEAN DEFAULT FALSE NOT NULL,
 
 created_at DATETIME DEFAULT CURRENT_TIMESTAMP NOT NULL,
 
@@ -37,7 +37,7 @@ account_id INT NULL,
 
 input_login_id VARCHAR(255) NOT NULL,
 
-status TINYINT(1) NOT NULL,
+status BOOLEAN NOT NULL,
 
 ip_address VARCHAR(45) NOT NULL,
 

@@ -58,7 +58,6 @@ export const Header: React.FC = () => {
           </p>
         </div>
       </div>
-      <div className="header-bottom-content"></div>
     </div>
   );
 };

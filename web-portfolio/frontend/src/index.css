@@ -44,7 +44,8 @@
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   margin: 0;
   overscroll-behavior-y: auto;
   background-color: #f3f1ed;
@@ -146,4 +147,8 @@ code {
 
 .link-text-setting {
   @apply text-blue-600 hover:underline;
+}
+
+.header-bottom-content {
+  @apply pt-18;
 }

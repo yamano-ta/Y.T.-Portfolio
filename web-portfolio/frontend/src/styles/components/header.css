@@ -30,10 +30,6 @@
   color: #f3f1ed;
 }
 
-.header-bottom-content {
-  @apply mt-15;
-}
-
 .header-log-size {
   @apply h-12 w-auto;
 }
