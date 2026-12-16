@@ -1,6 +1,6 @@
 export const GITHUB_URL = {
 
-    WEB_PORTFOLIO: 'https://github.com/yamano-ta/Y.T.-Portfolio.git',
-    PORTFOLIO_MANAGER: 'https://github.com/yamano-ta/PortfolioManager.git',
+    WEB_PORTFOLIO: 'https://github.com/yama-tiger/Y.T.-Portfolio',
+    PORTFOLIO_MANAGER: 'https://github.com/yama-tiger/PortfolioManager',
 
   } as const;
