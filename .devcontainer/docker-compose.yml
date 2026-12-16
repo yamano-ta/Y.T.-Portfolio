@@ -26,9 +26,11 @@ services:
       MYSQL_DATABASE: dev_portfolio_db
       MYSQL_USER: user
       MYSQL_PASSWORD: password
+      TZ: Asia/Tokyo
+    command: --default-time-zone=+09:00
     volumes:
       - mysql-data:/var/lib/mysql
-      - ./my.cnf:/etc/mysql/conf.d/my.cnf:z
+  #   - ./my.cnf:/etc/mysql/conf.d/my.cnf:z
     ports:
       - "3306:3306"
 
