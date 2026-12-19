@@ -94,16 +94,16 @@ Webアプリ側
 
 11. VS Code上のターミナルを2つ表示させる(＋ ボタンでターミナル追加)
 
-12. 1つ目のターミナルで以下コマンドを順番に実行してバックエンド起動
-    cd /workspace/web-portfolio/backend
-    cp .env.example .env
-    source /workspace/web-portfolio/backend/venv/bin/activate
+12. 1つ目のターミナルで以下コマンドを順番に実行してバックエンド起動<br>
+    cd /workspace/web-portfolio/backend<br>
+    cp .env.example .env<br>
+    source /workspace/web-portfolio/backend/venv/bin/activate<br>
     uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 
-13. 2つ目のターミナルで以下コマンドを順番に実行してフロントエンド実行
-    cd /workspace/web-portfolio/frontend
-    cp .env.example .env
-    npm run dev
+13. 2つ目のターミナルで以下コマンドを順番に実行してフロントエンド実行<br>
+    cd /workspace/web-portfolio/frontend<br>
+    cp .env.example .env<br>
+    npm run dev<br>
 
 <http://localhost:5173> を開くとログイン画面が表示されまが、
 Dockerに構築されたDB(MySQL)にテーブルが存在しておらずログインできないため、
